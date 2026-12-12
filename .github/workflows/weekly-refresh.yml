@@ -1,0 +1,28 @@
+# Phase 2 (not enabled): refresh after the Thursday 8:30 a.m. ET DOL release and
+# rebuild the report. Only manual runs are possible until the schedule below is
+# uncommented. 14:30 UTC is 9:30 a.m. ET in winter and 10:30 a.m. ET in summer.
+name: weekly-refresh
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "30 14 * * 4"
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: python -m pip install -e ".[dev]"
+      - run: claims-radar refresh
+      - run: claims-radar labels
+      - run: python -m pytest -q
+      - run: claims-radar demo
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-report
+          path: reports/
