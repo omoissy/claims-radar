@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claims-radar"
+version = "0.1.0"
+description = "Weekly triage of state unemployment-insurance claims: signal vs. reporting disruption"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "omoissy" }]
+requires-python = ">=3.11"
+dependencies = ["duckdb>=1.0", "pandas>=2.1", "pyarrow>=14", "numpy>=1.26", "requests>=2.31"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+llm = ["transformers>=4.44", "torch>=2.2"]
+
+[project.scripts]
+claims-radar = "claims_radar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
