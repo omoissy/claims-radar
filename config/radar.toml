@@ -1,0 +1,42 @@
+# Claims Radar detection settings.
+# These values were fixed before the replay benchmark was run for the first
+# time and are not tuned on the labeled events. Changing them is a new
+# experiment: record why, and rerun the full replay.
+
+[robust_seasonal]
+years_back = 5            # prior non-pandemic years used for the seasonal ratio
+max_lookback_years = 8    # how far back to search for those years
+level_weeks = 13          # weeks in the recent-level window (robust median)
+min_level_weeks = 8
+min_years = 3
+log_scale_floor = 0.08    # minimum residual scale on the log scale (~8%)
+adv_rev_weeks = 26        # weeks used to estimate the advance/revised ratio
+adv_rev_clip = [0.85, 1.20]
+
+[alert]
+z = 3.5                   # robust z threshold (both directions)
+min_excess_claims = 250   # and at least this many claims above/below expected
+min_excess_per_100k = 15  # and at least this many per 100k covered workers
+warning_z = 6.0
+critical_z = 10.0
+critical_per_100k = 100.0
+
+[baseline_wow]
+pct = 0.30                # |advance / prior week - 1| >= 30%
+min_change = 100          # and at least 100 claims
+
+[baseline_zscore]
+z = 3.0
+weeks = 52
+min_weeks = 26
+
+[data_quality]
+revision_pct = 0.25       # advance -> revised change of 25% or more
+revision_min_claims = 250
+
+[context]
+disaster_lookback_days = 35   # FEMA incident began within this many days before week end
+warn_before_days = 21         # WARN layoff start within [week_end - 21d, week_end + 7d]
+warn_after_days = 7
+warn_min_workers = 250
+notice_pad_weeks = 2          # official notice window +/- this many weeks
