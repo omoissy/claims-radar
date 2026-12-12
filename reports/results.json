@@ -1,0 +1,1499 @@
+{
+  "summary": {
+    "methods": {
+      "wow": {
+        "alerts_total": 3662,
+        "alerts_per_week_mean": 8.0661,
+        "alerts_per_week_ci95": [
+          7.511,
+          8.6344
+        ],
+        "alerts_per_week_p90": 15.0,
+        "thanksgiving_false_alarms": 391,
+        "thanksgiving_control_state_weeks": 829,
+        "holiday_false_alarms": 1123,
+        "holiday_control_state_weeks": 4330,
+        "event_recall": 0.6667,
+        "event_recall_ci95": [
+          0.5098,
+          0.7937
+        ],
+        "events_detected": 26,
+        "events": 39,
+        "median_delay_weeks": 1.0,
+        "labeled_precision": 0.0393,
+        "labeled_precision_ci95": [
+          0.0296,
+          0.0521
+        ],
+        "alerts_in_event_windows": 46,
+        "alerts_in_holiday_controls": 1123,
+        "recall_by_type": {
+          "disaster": {
+            "detected": 20,
+            "n": 23,
+            "ci95": [
+              0.6787,
+              0.9546
+            ]
+          },
+          "layoff": {
+            "detected": 2,
+            "n": 12,
+            "ci95": [
+              0.047,
+              0.448
+            ]
+          },
+          "reporting_disruption": {
+            "detected": 4,
+            "n": 4,
+            "ci95": [
+              0.5101,
+              1.0
+            ]
+          }
+        }
+      },
+      "zscore": {
+        "alerts_total": 521,
+        "alerts_per_week_mean": 1.1476,
+        "alerts_per_week_ci95": [
+          0.9493,
+          1.3612
+        ],
+        "alerts_per_week_p90": 2.0,
+        "thanksgiving_false_alarms": 38,
+        "thanksgiving_control_state_weeks": 829,
+        "holiday_false_alarms": 209,
+        "holiday_control_state_weeks": 4330,
+        "event_recall": 0.2821,
+        "event_recall_ci95": [
+          0.1654,
+          0.4378
+        ],
+        "events_detected": 11,
+        "events": 39,
+        "median_delay_weeks": 1.0,
+        "labeled_precision": 0.0752,
+        "labeled_precision_ci95": [
+          0.0475,
+          0.1172
+        ],
+        "alerts_in_event_windows": 17,
+        "alerts_in_holiday_controls": 209,
+        "recall_by_type": {
+          "disaster": {
+            "detected": 10,
+            "n": 23,
+            "ci95": [
+              0.2563,
+              0.6319
+            ]
+          },
+          "layoff": {
+            "detected": 0,
+            "n": 12,
+            "ci95": [
+              0.0,
+              0.2425
+            ]
+          },
+          "reporting_disruption": {
+            "detected": 1,
+            "n": 4,
+            "ci95": [
+              0.0456,
+              0.6994
+            ]
+          }
+        }
+      },
+      "radar": {
+        "alerts_total": 1150,
+        "alerts_per_week_mean": 2.533,
+        "alerts_per_week_ci95": [
+          2.3392,
+          2.7357
+        ],
+        "alerts_per_week_p90": 5.0,
+        "thanksgiving_false_alarms": 34,
+        "thanksgiving_control_state_weeks": 829,
+        "holiday_false_alarms": 203,
+        "holiday_control_state_weeks": 4330,
+        "event_recall": 0.4359,
+        "event_recall_ci95": [
+          0.293,
+          0.5902
+        ],
+        "events_detected": 17,
+        "events": 39,
+        "median_delay_weeks": 2.0,
+        "labeled_precision": 0.1612,
+        "labeled_precision_ci95": [
+          0.1202,
+          0.2127
+        ],
+        "alerts_in_event_windows": 39,
+        "alerts_in_holiday_controls": 203,
+        "recall_by_type": {
+          "disaster": {
+            "detected": 12,
+            "n": 23,
+            "ci95": [
+              0.3296,
+              0.7076
+            ]
+          },
+          "layoff": {
+            "detected": 2,
+            "n": 12,
+            "ci95": [
+              0.047,
+              0.448
+            ]
+          },
+          "reporting_disruption": {
+            "detected": 3,
+            "n": 4,
+            "ci95": [
+              0.3006,
+              0.9544
+            ]
+          }
+        }
+      },
+      "radar_plus_dq": {
+        "alerts_total": 1714,
+        "alerts_per_week_mean": 3.7753,
+        "alerts_per_week_ci95": [
+          3.5396,
+          4.0198
+        ],
+        "alerts_per_week_p90": 7.0,
+        "thanksgiving_false_alarms": 45,
+        "thanksgiving_control_state_weeks": 829,
+        "holiday_false_alarms": 297,
+        "holiday_control_state_weeks": 4330,
+        "event_recall": 0.4615,
+        "event_recall_ci95": [
+          0.3157,
+          0.6143
+        ],
+        "events_detected": 18,
+        "events": 39,
+        "median_delay_weeks": 1.0,
+        "labeled_precision": 0.1316,
+        "labeled_precision_ci95": [
+          0.0998,
+          0.1715
+        ],
+        "alerts_in_event_windows": 45,
+        "alerts_in_holiday_controls": 297,
+        "recall_by_type": {
+          "disaster": {
+            "detected": 12,
+            "n": 23,
+            "ci95": [
+              0.3296,
+              0.7076
+            ]
+          },
+          "layoff": {
+            "detected": 2,
+            "n": 12,
+            "ci95": [
+              0.047,
+              0.448
+            ]
+          },
+          "reporting_disruption": {
+            "detected": 4,
+            "n": 4,
+            "ci95": [
+              0.5101,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    "weeks_scored": 454,
+    "state_weeks_scored": 24061
+  },
+  "events": [
+    {
+      "event_id": "DR-4285-NC",
+      "state": "NC",
+      "event_type": "disaster",
+      "start": "2016-10-04",
+      "window": "2016-10-08..2016-11-05",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4285",
+      "source_note": "FEMA Hurricane Matthew (DR-4285), declared 2016-10-10, 50 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 2.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 2.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 2.0,
+      "radar_first_tags": "Weather/disaster context|Possible layoff wave",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4332-TX",
+      "state": "TX",
+      "event_type": "disaster",
+      "start": "2017-08-23",
+      "window": "2017-08-26..2017-09-23",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4332",
+      "source_note": "FEMA Hurricane Harvey (DR-4332), declared 2017-08-25, 53 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 1.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 1.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 1.0,
+      "radar_first_tags": "Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4337-FL",
+      "state": "FL",
+      "event_type": "disaster",
+      "start": "2017-09-04",
+      "window": "2017-09-09..2017-10-07",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4337",
+      "source_note": "FEMA Hurricane Irma (DR-4337), declared 2017-09-10, 67 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 2.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 2.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 1.0,
+      "radar_first_tags": "Reporting disruption or unusual filing pattern (needs review)|Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4336-PR",
+      "state": "PR",
+      "event_type": "disaster",
+      "start": "2017-09-05",
+      "window": "2017-09-09..2017-10-07",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4336",
+      "source_note": "FEMA Hurricane Irma (DR-4336), declared 2017-09-10, 32 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 0.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": true,
+      "radar_delay_weeks": 0.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 0.0,
+      "radar_first_tags": "Reporting disruption or unusual filing pattern (needs review)|Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4338-GA",
+      "state": "GA",
+      "event_type": "disaster",
+      "start": "2017-09-07",
+      "window": "2017-09-09..2017-10-07",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4338",
+      "source_note": "FEMA Hurricane Irma (DR-4338), declared 2017-09-15, 159 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 2.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": true,
+      "radar_delay_weeks": 2.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 2.0,
+      "radar_first_tags": "Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4339-PR",
+      "state": "PR",
+      "event_type": "disaster",
+      "start": "2017-09-17",
+      "window": "2017-09-23..2017-10-21",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4339",
+      "source_note": "FEMA Hurricane Maria (DR-4339), declared 2017-09-20, 78 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 2.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": true,
+      "radar_delay_weeks": 2.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 0.0,
+      "radar_first_tags": "Reporting disruption or unusual filing pattern (needs review)|Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4393-NC",
+      "state": "NC",
+      "event_type": "disaster",
+      "start": "2018-09-07",
+      "window": "2018-09-08..2018-10-06",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4393",
+      "source_note": "FEMA Hurricane Florence (DR-4393), declared 2018-09-14, 52 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 2.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 2.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 2.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 2.0,
+      "radar_first_tags": "Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4400-GA",
+      "state": "GA",
+      "event_type": "disaster",
+      "start": "2018-10-09",
+      "window": "2018-10-13..2018-11-10",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4400",
+      "source_note": "FEMA Hurricane Michael (DR-4400), declared 2018-10-14, 69 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": true,
+      "radar_delay_weeks": 1.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 1.0,
+      "radar_first_tags": "Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4671-PR",
+      "state": "PR",
+      "event_type": "disaster",
+      "start": "2022-09-17",
+      "window": "2022-09-17..2022-10-15",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4671",
+      "source_note": "FEMA Hurricane Fiona (DR-4671), declared 2022-09-21, 78 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 2.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 2.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 2.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 2.0,
+      "radar_first_tags": "Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4673-FL",
+      "state": "FL",
+      "event_type": "disaster",
+      "start": "2022-09-23",
+      "window": "2022-09-24..2022-10-22",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4673",
+      "source_note": "FEMA Hurricane Ian (DR-4673), declared 2022-09-29, 69 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 2.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 2.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 2.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 2.0,
+      "radar_first_tags": "Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4677-SC",
+      "state": "SC",
+      "event_type": "disaster",
+      "start": "2022-09-25",
+      "window": "2022-10-01..2022-10-29",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4677",
+      "source_note": "FEMA Hurricane Ian (DR-4677), declared 2022-11-21, 46 designated areas",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4680-FL",
+      "state": "FL",
+      "event_type": "disaster",
+      "start": "2022-11-07",
+      "window": "2022-11-12..2022-12-10",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4680",
+      "source_note": "FEMA Hurricane Nicole (DR-4680), declared 2022-12-13, 63 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 2.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "WARN-WA-20230319-amazon",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2023-03-19",
+      "window": "2023-03-25..2023-04-22",
+      "weeks_scored": 5,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: Amazon, 2320 workers, layoff start 2023-03-19, received 2023-01-18",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "WARN-WA-20230414-davidsbridalllc",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2023-04-14",
+      "window": "2023-04-15..2023-05-13",
+      "weeks_scored": 5,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: David's Bridal LLC, 9266 workers, layoff start 2023-04-14, received 2023-04-17",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4734-FL",
+      "state": "FL",
+      "event_type": "disaster",
+      "start": "2023-08-27",
+      "window": "2023-09-02..2023-09-30",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4734",
+      "source_note": "FEMA Hurricane Idalia (DR-4734), declared 2023-08-31, 49 designated areas",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4738-GA",
+      "state": "GA",
+      "event_type": "disaster",
+      "start": "2023-08-30",
+      "window": "2023-09-02..2023-09-30",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4738",
+      "source_note": "FEMA Hurricane Idalia (DR-4738), declared 2023-09-07, 32 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 3.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "UAW-2023-MI",
+      "state": "MI",
+      "event_type": "layoff",
+      "start": "2023-09-15",
+      "window": "2023-09-16..2023-12-02",
+      "weeks_scored": 12,
+      "source_url": "https://uaw-newsroom.prgloo.com/press-release/uaw-launches-historic-stand-up-strike-against-big-three-automakers",
+      "source_note": "UAW strike began Sep 15 2023 (UAW release); tentative agreements ended it Oct 30 2023 (AP https://apnews.com/article/general-motors-ford-stellantis-uaw-strike-34f6f0d7ca32a671783594722b20fb24). DOL state comments for MI cite layoffs in transportation equipment manufacturing for weeks ending Sep 23, Oct 7 and Oct 28 2023",
+      "wow_detected": true,
+      "wow_delay_weeks": 3.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "UAW-2023-OH",
+      "state": "OH",
+      "event_type": "layoff",
+      "start": "2023-09-15",
+      "window": "2023-09-16..2023-12-02",
+      "weeks_scored": 12,
+      "source_url": "https://uaw-newsroom.prgloo.com/press-release/uaw-launches-historic-stand-up-strike-against-big-three-automakers",
+      "source_note": "Same strike; DOL state comment for OH cites layoffs in the manufacturing and automotive industries for week ending Sep 23 2023",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": true,
+      "radar_delay_weeks": 0.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 0.0,
+      "radar_first_tags": "Reporting disruption or unusual filing pattern (needs review)",
+      "radar_expected_tag_present": false
+    },
+    {
+      "event_id": "MT-2023-ui-cutover",
+      "state": "MT",
+      "event_type": "reporting_disruption",
+      "start": "2023-10-02",
+      "window": "2023-10-07..2023-11-04",
+      "weeks_scored": 5,
+      "source_url": "https://news.mt.gov/Department-of-Labor-and-Industry/Montana-Successfully-Replaces-Decades-Old-Unemployment-Insurance-System",
+      "source_note": "Official DLI release; launch date only",
+      "wow_detected": true,
+      "wow_delay_weeks": 3.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 1.0,
+      "radar_first_tags": "Reporting disruption or unusual filing pattern (needs review)",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "OR-2024-frances-cutover",
+      "state": "OR",
+      "event_type": "reporting_disruption",
+      "start": "2024-02-28",
+      "window": "2024-03-02..2024-04-06",
+      "weeks_scored": 6,
+      "source_url": "https://paidleave.oregon.gov/bulletins/2024-02-01/special-edition--frances-online-unavailable-starting-5-pm-february-28/",
+      "source_note": "Official OED/Paid Leave Oregon notice of system downtime",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": true,
+      "radar_delay_weeks": 0.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 0.0,
+      "radar_first_tags": "Reporting disruption or unusual filing pattern (needs review)",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "WARN-WA-20240406-raterlabsinc",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2024-04-06",
+      "window": "2024-04-06..2024-05-04",
+      "weeks_scored": 5,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: RaterLabs, Inc., 3657 workers, layoff start 2024-04-06, received 2024-02-06",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4798-TX",
+      "state": "TX",
+      "event_type": "disaster",
+      "start": "2024-07-05",
+      "window": "2024-07-06..2024-08-03",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4798",
+      "source_note": "FEMA Hurricane Beryl (DR-4798), declared 2024-07-09, 67 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 1.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 1.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 1.0,
+      "radar_first_tags": "Weather/disaster context",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4806-FL",
+      "state": "FL",
+      "event_type": "disaster",
+      "start": "2024-08-01",
+      "window": "2024-08-03..2024-08-31",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4806",
+      "source_note": "FEMA Hurricane Debby (DR-4806), declared 2024-08-10, 61 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 2.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4821-GA",
+      "state": "GA",
+      "event_type": "disaster",
+      "start": "2024-08-04",
+      "window": "2024-08-10..2024-09-07",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4821",
+      "source_note": "FEMA Tropical Storm Debby (DR-4821), declared 2024-09-24, 35 designated areas",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4828-FL",
+      "state": "FL",
+      "event_type": "disaster",
+      "start": "2024-09-23",
+      "window": "2024-09-28..2024-10-26",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4828",
+      "source_note": "FEMA Hurricane Helene (DR-4828), declared 2024-09-28, 47 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 1.0,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4830-GA",
+      "state": "GA",
+      "event_type": "disaster",
+      "start": "2024-09-24",
+      "window": "2024-09-28..2024-10-26",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4830",
+      "source_note": "FEMA Hurricane Helene (DR-4830), declared 2024-09-30, 94 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 2.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4827-NC",
+      "state": "NC",
+      "event_type": "disaster",
+      "start": "2024-09-25",
+      "window": "2024-09-28..2024-10-26",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4827",
+      "source_note": "FEMA Tropical Storm Helene (DR-4827), declared 2024-09-28, 40 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 1.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 2.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 2.0,
+      "radar_first_tags": "Weather/disaster context|Possible layoff wave",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "DR-4829-SC",
+      "state": "SC",
+      "event_type": "disaster",
+      "start": "2024-09-25",
+      "window": "2024-09-28..2024-10-26",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4829",
+      "source_note": "FEMA Hurricane Helene (DR-4829), declared 2024-09-29, 34 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4831-VA",
+      "state": "VA",
+      "event_type": "disaster",
+      "start": "2024-09-25",
+      "window": "2024-09-28..2024-10-26",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4831",
+      "source_note": "FEMA Tropical Storm Helene (DR-4831), declared 2024-10-01, 37 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "DR-4834-FL",
+      "state": "FL",
+      "event_type": "disaster",
+      "start": "2024-10-05",
+      "window": "2024-10-05..2024-11-02",
+      "weeks_scored": 5,
+      "source_url": "https://www.fema.gov/disaster/4834",
+      "source_note": "FEMA Hurricane Milton (DR-4834), declared 2024-10-11, 52 designated areas",
+      "wow_detected": true,
+      "wow_delay_weeks": 0.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 0.0,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "WARN-WA-20250117-boeing",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2025-01-17",
+      "window": "2025-01-18..2025-02-15",
+      "weeks_scored": 5,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: Boeing, 2192 workers, layoff start 2025-01-17, received 2024-11-15",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": true,
+      "radar_delay_weeks": 4.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 4.0,
+      "radar_first_tags": "Possible layoff wave",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "IA-2025-ui-cutover",
+      "state": "IA",
+      "event_type": "reporting_disruption",
+      "start": "2025-05-25",
+      "window": "2025-05-31..2025-07-05",
+      "weeks_scored": 6,
+      "source_url": "https://www.kcci.com/article/iowa-workforce-development-launches-new-unemployment-online-system/64950166",
+      "source_note": "News report; shutdown week not exact",
+      "wow_detected": true,
+      "wow_delay_weeks": 0.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": true,
+      "radar_delay_weeks": 0.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 0.0,
+      "radar_first_tags": "Reporting disruption or unusual filing pattern (needs review)",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "NV-2025-nui-cutover",
+      "state": "NV",
+      "event_type": "reporting_disruption",
+      "start": "2025-06-30",
+      "window": "2025-07-05..2025-08-09",
+      "weeks_scored": 6,
+      "source_url": "https://detr.nv.gov/content/media/Pre_GoLive_Direct_Communication_Claimant_CSS.pdf",
+      "source_note": "Official DETR claimant notice of system downtime",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": true,
+      "zscore_delay_weeks": 1.0,
+      "radar_detected": true,
+      "radar_delay_weeks": 1.0,
+      "radar_plus_dq_detected": true,
+      "radar_plus_dq_delay_weeks": 1.0,
+      "radar_first_tags": "Reporting disruption or unusual filing pattern (needs review)",
+      "radar_expected_tag_present": true
+    },
+    {
+      "event_id": "WARN-WA-20250712-microsoft",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2025-07-12",
+      "window": "2025-07-12..2025-08-09",
+      "weeks_scored": 5,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: Microsoft, 1985 workers, layoff start 2025-07-12, received 2025-05-13",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "WARN-WA-20251121-stemiltagservice",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2025-11-21",
+      "window": "2025-11-22..2025-12-20",
+      "weeks_scored": 0,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: Stemilt Ag Services LLC, 1561 workers, layoff start 2025-11-21, received 2025-10-06",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "WARN-WA-20251125-gebbersfarmsetal",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2025-11-25",
+      "window": "2025-11-29..2025-12-27",
+      "weeks_scored": 0,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: Gebbers Farms, Etal, 3465 workers, layoff start 2025-11-25, received 2025-10-10",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "WARN-WA-20260126-amazon",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2026-01-26",
+      "window": "2026-01-31..2026-02-28",
+      "weeks_scored": 5,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: Amazon, 2303 workers, layoff start 2026-01-26, received 2025-10-28",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "WARN-WA-20260428-amazon",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2026-04-28",
+      "window": "2026-05-02..2026-05-30",
+      "weeks_scored": 5,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: Amazon, 2198 workers, layoff start 2026-04-28, received 2026-01-30",
+      "wow_detected": false,
+      "wow_delay_weeks": null,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    },
+    {
+      "event_id": "WARN-WA-20261125-gebbersfarmsetal",
+      "state": "WA",
+      "event_type": "layoff",
+      "start": "2026-11-25",
+      "window": "2026-11-28..2026-12-26",
+      "weeks_scored": 2,
+      "source_url": "https://fortress.wa.gov/esd/file/warn/Public/SearchWARN.aspx",
+      "source_note": "WA WARN: Gebbers Farms, Etal, 3445 workers, layoff start 2026-11-25, received 2026-09-25",
+      "wow_detected": true,
+      "wow_delay_weeks": 1.0,
+      "zscore_detected": false,
+      "zscore_delay_weeks": null,
+      "radar_detected": false,
+      "radar_delay_weeks": null,
+      "radar_plus_dq_detected": false,
+      "radar_plus_dq_delay_weeks": null,
+      "radar_first_tags": null,
+      "radar_expected_tag_present": null
+    }
+  ],
+  "brief_audit": {
+    "briefs": 400,
+    "template_verifier_failures": 0,
+    "numeric_problems": 0,
+    "causal_violations": 0,
+    "published_numeric_hallucination_rate": 0.0,
+    "stress_test": {
+      "number_changed": {
+        "caught": 400,
+        "n": 400,
+        "rate": 1.0
+      },
+      "wrong_state": {
+        "caught": 400,
+        "n": 400,
+        "rate": 1.0
+      },
+      "causal_phrase": {
+        "caught": 400,
+        "n": 400,
+        "rate": 1.0
+      },
+      "foreign_fact_id": {
+        "caught": 399,
+        "n": 399,
+        "rate": 1.0
+      },
+      "accusatory_term": {
+        "caught": 400,
+        "n": 400,
+        "rate": 1.0
+      }
+    }
+  },
+  "synthetic_backlog": {
+    "n": 40,
+    "drop_fraction": 0.6,
+    "seed": 20261212,
+    "label": "SYNTHETIC",
+    "wow": {
+      "detected": 39,
+      "rate": 0.975,
+      "ci95": [
+        0.8712,
+        0.9956
+      ]
+    },
+    "zscore": {
+      "detected": 11,
+      "rate": 0.275,
+      "ci95": [
+        0.1611,
+        0.4284
+      ]
+    },
+    "radar": {
+      "detected": 35,
+      "rate": 0.875,
+      "ci95": [
+        0.7389,
+        0.9454
+      ]
+    },
+    "radar_drop_rebound_pairs": 19,
+    "cases": [
+      {
+        "state": "AZ",
+        "week_ending": "2024-11-16",
+        "moved_claims": 1582,
+        "wow": true,
+        "zscore": true,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "IA",
+        "week_ending": "2025-08-16",
+        "moved_claims": 1556,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "WA",
+        "week_ending": "2025-09-20",
+        "moved_claims": 3023,
+        "wow": true,
+        "zscore": true,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "PA",
+        "week_ending": "2025-11-22",
+        "moved_claims": 7798,
+        "wow": true,
+        "zscore": true,
+        "radar": false,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "CT",
+        "week_ending": "2025-12-20",
+        "moved_claims": 3289,
+        "wow": true,
+        "zscore": true,
+        "radar": false,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "NV",
+        "week_ending": "2025-12-20",
+        "moved_claims": 1955,
+        "wow": true,
+        "zscore": true,
+        "radar": false,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "OH",
+        "week_ending": "2026-04-11",
+        "moved_claims": 2888,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "FL",
+        "week_ending": "2026-08-08",
+        "moved_claims": 3373,
+        "wow": true,
+        "zscore": true,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "OR",
+        "week_ending": "2026-10-31",
+        "moved_claims": 2901,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "WI",
+        "week_ending": "2016-11-19",
+        "moved_claims": 4133,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "KY",
+        "week_ending": "2017-04-01",
+        "moved_claims": 1318,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "TN",
+        "week_ending": "2017-04-08",
+        "moved_claims": 1555,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "MI",
+        "week_ending": "2017-05-27",
+        "moved_claims": 3182,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "FL",
+        "week_ending": "2017-07-29",
+        "moved_claims": 4358,
+        "wow": true,
+        "zscore": true,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "MO",
+        "week_ending": "2017-08-26",
+        "moved_claims": 1739,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "TX",
+        "week_ending": "2017-09-30",
+        "moved_claims": 10238,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "MT",
+        "week_ending": "2017-12-16",
+        "moved_claims": 861,
+        "wow": true,
+        "zscore": true,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "MO",
+        "week_ending": "2018-03-31",
+        "moved_claims": 2244,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "WI",
+        "week_ending": "2018-04-28",
+        "moved_claims": 3458,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "TN",
+        "week_ending": "2018-12-22",
+        "moved_claims": 1806,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "VT",
+        "week_ending": "2018-12-22",
+        "moved_claims": 656,
+        "wow": false,
+        "zscore": false,
+        "radar": false,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "IN",
+        "week_ending": "2019-04-13",
+        "moved_claims": 1510,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "PA",
+        "week_ending": "2019-07-20",
+        "moved_claims": 6820,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "SC",
+        "week_ending": "2019-08-03",
+        "moved_claims": 1409,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "KY",
+        "week_ending": "2019-08-10",
+        "moved_claims": 1434,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "IL",
+        "week_ending": "2019-10-26",
+        "moved_claims": 5020,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "PA",
+        "week_ending": "2022-08-20",
+        "moved_claims": 3759,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "MO",
+        "week_ending": "2022-10-01",
+        "moved_claims": 3521,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "IA",
+        "week_ending": "2022-11-05",
+        "moved_claims": 964,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "WI",
+        "week_ending": "2023-01-21",
+        "moved_claims": 3362,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "MO",
+        "week_ending": "2023-02-11",
+        "moved_claims": 1824,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "SC",
+        "week_ending": "2023-05-27",
+        "moved_claims": 1264,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "WA",
+        "week_ending": "2023-09-02",
+        "moved_claims": 2720,
+        "wow": true,
+        "zscore": true,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "OH",
+        "week_ending": "2023-10-14",
+        "moved_claims": 3475,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "MO",
+        "week_ending": "2023-10-21",
+        "moved_claims": 1510,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      },
+      {
+        "state": "OK",
+        "week_ending": "2023-11-04",
+        "moved_claims": 766,
+        "wow": true,
+        "zscore": true,
+        "radar": false,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "MO",
+        "week_ending": "2023-12-09",
+        "moved_claims": 1655,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "NC",
+        "week_ending": "2023-12-23",
+        "moved_claims": 1573,
+        "wow": true,
+        "zscore": true,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "OR",
+        "week_ending": "2024-03-16",
+        "moved_claims": 1462,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": false
+      },
+      {
+        "state": "MN",
+        "week_ending": "2024-07-27",
+        "moved_claims": 2223,
+        "wow": true,
+        "zscore": false,
+        "radar": true,
+        "radar_drop_rebound": true
+      }
+    ]
+  },
+  "revisions": {
+    "first_revised_vs_latest_median_abs_pct": 0.0,
+    "first_revised_vs_latest_p95_abs_pct": 0.0176,
+    "first_revised_vs_latest_share_identical": 0.6581,
+    "pairs": 31214,
+    "advance_to_revised_median_abs_pct": 0.0336,
+    "advance_to_revised_p95_abs_pct": 0.195
+  },
+  "model_eval": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "n": 30,
+    "parsed": 23,
+    "fallback_to_template": 7,
+    "briefs_with_unsupported_numbers_before_verifier": 0,
+    "causal_rejections": 0,
+    "published_briefs_failing_verifier": 0,
+    "run_id": "run-20261212T092132",
+    "from_saved_file": "reports/model_eval.json"
+  },
+  "eta539_repeat_rate": 0.0004,
+  "eta539_repeat_states_latest_week": [
+    "MD"
+  ],
+  "maryland_eta539_tail": [
+    {
+      "week_ending": "2026-11-21",
+      "initial_claims": 2297,
+      "continued_claims": 20584,
+      "repeat_of_prior_week": false
+    },
+    {
+      "week_ending": "2026-11-28",
+      "initial_claims": 2194,
+      "continued_claims": 20441,
+      "repeat_of_prior_week": false
+    },
+    {
+      "week_ending": "2026-12-05",
+      "initial_claims": 2194,
+      "continued_claims": 20441,
+      "repeat_of_prior_week": true
+    }
+  ],
+  "manifest": {
+    "run_id": "run-20261212T092653",
+    "version": "0.1.0",
+    "git_sha": "d0d0184635fca151ceccfb09d337f41b36f77092",
+    "git_dirty": false,
+    "config_sha256_16": "07ee39cc0f87bc5e",
+    "python": "3.13.5",
+    "duckdb": "2.0.1",
+    "pandas": "3.1.2",
+    "inputs": {
+      "eta539_snapshot.parquet": "596b63bfd9be91d8",
+      "fema_declarations.parquet": "f85ddca9451d37f0",
+      "official_notices.csv": "a2935da8e0dbbe88",
+      "release_vintages.parquet": "6637afb05c2a537f",
+      "state_comments.parquet": "f4992e20b317a34b",
+      "warn_notices_wa.parquet": "79957f55560d735a"
+    },
+    "labels_sha256_16": "64b54605a2e4057c",
+    "eta539_as_of": "2026-12-12",
+    "latest_release": "2026-12-10",
+    "seconds": 95.0,
+    "synthetic_seed": 20261212
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n": 30,
+  "parsed": 23,
+  "fallback_to_template": 7,
+  "briefs_with_unsupported_numbers_before_verifier": 0,
+  "causal_rejections": 0,
+  "published_briefs_failing_verifier": 0,
+  "run_id": "run-20261212T092132"
+}

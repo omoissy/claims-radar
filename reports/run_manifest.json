@@ -1,0 +1,23 @@
+{
+  "run_id": "run-20261212T092653",
+  "version": "0.1.0",
+  "git_sha": "d0d0184635fca151ceccfb09d337f41b36f77092",
+  "git_dirty": false,
+  "config_sha256_16": "07ee39cc0f87bc5e",
+  "python": "3.13.5",
+  "duckdb": "2.0.1",
+  "pandas": "3.1.2",
+  "inputs": {
+    "eta539_snapshot.parquet": "596b63bfd9be91d8",
+    "fema_declarations.parquet": "f85ddca9451d37f0",
+    "official_notices.csv": "a2935da8e0dbbe88",
+    "release_vintages.parquet": "6637afb05c2a537f",
+    "state_comments.parquet": "f4992e20b317a34b",
+    "warn_notices_wa.parquet": "79957f55560d735a"
+  },
+  "labels_sha256_16": "64b54605a2e4057c",
+  "eta539_as_of": "2026-12-12",
+  "latest_release": "2026-12-10",
+  "seconds": 95.0,
+  "synthetic_seed": 20261212
+}
