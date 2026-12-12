@@ -9,7 +9,7 @@ of sentences, each listing the fact IDs it uses. The verifier rejects a brief if
 * the text names a different state;
 * it uses causal language ("caused by", "due to", ...) without citing a source
   record that itself makes that attribution;
-* it uses an accusatory term (see BANNED_TERMS).
+* it uses an accusatory term (listed in config/blocked_terms.txt).
 
 Optional model mode: a small open model (default Qwen2.5-0.5B-Instruct, run
 locally on CPU) only picks which fact IDs to explain and writes a short
@@ -21,6 +21,7 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import dataclass, field
+from pathlib import Path
 
 import pandas as pd
 
@@ -30,7 +31,19 @@ from .geo import STATE_NAMES
 CAUSAL = re.compile(r"\b(caused by|due to|because of|driven by|result(?:ed)? of|resulting from|"
                     r"led to|triggered by|attributable to|owing to|stems? from)\b", re.I)
 # Accusatory wording is not allowed in public output; a weekly count cannot show intent.
-BANNED_TERMS = re.compile(r"\b(fraud\w*|scam\w*|fake claims?|criminal\w*|theft)\b", re.I)
+BLOCKED_TERMS_PATH = Path(__file__).resolve().parents[2] / "config" / "blocked_terms.txt"
+
+
+def load_blocked_terms(path: Path = BLOCKED_TERMS_PATH) -> re.Pattern:
+    """Compile the blocked-term patterns listed in config/blocked_terms.txt."""
+    terms = [ln.strip() for ln in path.read_text(encoding="utf-8").splitlines()
+             if ln.strip() and not ln.lstrip().startswith("#")]
+    if not terms:
+        raise ValueError(f"no blocked terms listed in {path}")
+    return re.compile(r"\b(" + "|".join(f"(?:{t})" for t in terms) + r")\b", re.I)
+
+
+BANNED_TERMS = load_blocked_terms()
 NUM = re.compile(r"(?<![\w.])[-+]?\d[\d,]*(?:\.\d+)?%?")
 DATE = re.compile(r"\b\d{4}-\d{2}-\d{2}\b")
 

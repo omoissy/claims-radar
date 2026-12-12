@@ -1,0 +1,8 @@
+# Terms the brief verifier rejects in public output, one regular expression per line.
+# Blank lines and lines starting with # are ignored. Matching is case-insensitive
+# and applies to whole words.
+fraud\w*
+scam\w*
+fake claims?
+criminal\w*
+theft
